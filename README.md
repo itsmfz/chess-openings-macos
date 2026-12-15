@@ -1,4 +1,4 @@
-# Chess Openings Trainer
+![Chess Openings Trainer](docs/assets/banner.svg)
 
 A native macOS app for learning a line, recalling it on the board and reviewing missed moves with spaced repetition.
 
