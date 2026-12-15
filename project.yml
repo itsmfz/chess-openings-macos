@@ -1,0 +1,32 @@
+name: ChessOpeningsTrainer
+options:
+  bundleIdPrefix: com.mfawwaaz
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGNING_ALLOWED: "NO"
+    ENABLE_HARDENED_RUNTIME: "NO"
+    ENABLE_PREVIEWS: "YES"
+    DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+    ARCHS: "x86_64 arm64"
+    ONLY_ACTIVE_ARCH: "NO"
+
+targets:
+  ChessOpeningsTrainer:
+    type: application
+    platform: macOS
+    sources:
+      - ChessOpeningsTrainer
+    settings:
+      INFOPLIST_FILE: ChessOpeningsTrainer/App/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: com.mfawwaaz.chess-openings-macos
+      PRODUCT_NAME: Chess Openings Trainer
+

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "C50",
+    "name": "Italian Game",
+    "variation": "First steps",
+    "eco": "C50",
+    "family": "1e4",
+    "colour": "both",
+    "difficulty": "beginner",
+    "fco_briefing": "Both bishops point toward the opposing king. Prepare to castle before opening the center.",
+    "move_sequence": [
+      "e4",
+      "e5",
+      "Nf3",
+      "Nc6",
+      "Bc4",
+      "Bc5"
+    ],
+    "moves_explained": [
+      {
+        "san": "e4",
+        "side": "white",
+        "explanation": "Take space and open a diagonal for the bishop."
+      },
+      {
+        "san": "e5",
+        "side": "black",
+        "explanation": "Match White in the center."
+      },
+      {
+        "san": "Nf3",
+        "side": "white",
+        "explanation": "Attack e5 while developing."
+      },
+      {
+        "san": "Nc6",
+        "side": "black",
+        "explanation": "Defend e5 and develop the queen knight."
+      },
+      {
+        "san": "Bc4",
+        "side": "white",
+        "explanation": "Aim at f7 and clear the way to castle."
+      },
+      {
+        "san": "Bc5",
+        "side": "black",
+        "explanation": "Develop with pressure on f2."
+      }
+    ],
+    "strategic_themes": [
+      "Central control",
+      "Development"
+    ],
+    "key_idea": "Both bishops point toward the opposing king. Prepare to castle before opening the center.",
+    "common_mistake": "Moving the bishop twice without a threat costs time.",
+    "resulting_position": "Both bishops point toward the opposing king. Prepare to castle before opening the center.",
+    "variations": [
+      {
+        "name": "Two more moves",
+        "moves": [
+          {
+            "san": "e4",
+            "side": "white",
+            "explanation": "Take space and open a diagonal for the bishop."
+          },
+          {
+            "san": "e5",
+            "side": "black",
+            "explanation": "Match White in the center."
+          },
+          {
+            "san": "Nf3",
+            "side": "white",
+            "explanation": "Attack e5 while developing."
+          },
+          {
+            "san": "Nc6",
+            "side": "black",
+            "explanation": "Defend e5 and develop the queen knight."
+          },
+          {
+            "san": "Bc4",
+            "side": "white",
+            "explanation": "Aim at f7 and clear the way to castle."
+          },
+          {
+            "san": "Bc5",
+            "side": "black",
+            "explanation": "Develop with pressure on f2."
+          },
+          {
+            "san": "c3",
+            "side": "white",
+            "explanation": "Prepare d4."
+          },
+          {
+            "san": "Nf6",
+            "side": "black",
+            "explanation": "Attack e4."
+          }
+        ],
+        "key_idea": "Prepare d4. Attack e4."
+      }
+    ]
+  },
+  {
+    "id": "D30",
+    "name": "Queen’s Gambit",
+    "variation": "First steps",
+    "eco": "D30",
+    "family": "1d4",
+    "colour": "both",
+    "difficulty": "beginner",
+    "fco_briefing": "White challenges the central pawn chain at its base. Black holds d5 but needs a route for the c8 bishop.",
+    "move_sequence": [
+      "d4",
+      "d5",
+      "c4",
+      "e6",
+      "Nc3",
+      "Nf6"
+    ],
+    "moves_explained": [
+      {
+        "san": "d4",
+        "side": "white",
+        "explanation": "Claim e5 with a protected pawn."
+      },
+      {
+        "san": "d5",
+        "side": "black",
+        "explanation": "Occupy the center and control e4."
+      },
+      {
+        "san": "c4",
+        "side": "white",
+        "explanation": "Offer a wing pawn to pull Black away from d5."
+      },
+      {
+        "san": "e6",
+        "side": "black",
+        "explanation": "Support d5 with another pawn."
+      },
+      {
+        "san": "Nc3",
+        "side": "white",
+        "explanation": "Increase the pressure on d5."
+      },
+      {
+        "san": "Nf6",
+        "side": "black",
+        "explanation": "Add a defender and prepare to castle."
+      }
+    ],
+    "strategic_themes": [
+      "Central control",
+      "Development"
+    ],
+    "key_idea": "White challenges the central pawn chain at its base. Black holds d5 but needs a route for the c8 bishop.",
+    "common_mistake": "An early e3 can lock in the c1 bishop.",
+    "resulting_position": "White challenges the central pawn chain at its base. Black holds d5 but needs a route for the c8 bishop.",
+    "variations": [
+      {
+        "name": "Two more moves",
+        "moves": [
+          {
+            "san": "d4",
+            "side": "white",
+            "explanation": "Claim e5 with a protected pawn."
+          },
+          {
+            "san": "d5",
+            "side": "black",
+            "explanation": "Occupy the center and control e4."
+          },
+          {
+            "san": "c4",
+            "side": "white",
+            "explanation": "Offer a wing pawn to pull Black away from d5."
+          },
+          {
+            "san": "e6",
+            "side": "black",
+            "explanation": "Support d5 with another pawn."
+          },
+          {
+            "san": "Nc3",
+            "side": "white",
+            "explanation": "Increase the pressure on d5."
+          },
+          {
+            "san": "Nf6",
+            "side": "black",
+            "explanation": "Add a defender and prepare to castle."
+          },
+          {
+            "san": "Bg5",
+            "side": "white",
+            "explanation": "Pin the knight to the queen."
+          },
+          {
+            "san": "Be7",
+            "side": "black",
+            "explanation": "Break the pin."
+          }
+        ],
+        "key_idea": "Pin the knight to the queen. Break the pin."
+      }
+    ]
+  },
+  {
+    "id": "A20",
+    "name": "English Opening",
+    "variation": "First steps",
+    "eco": "A20",
+    "family": "flank",
+    "colour": "both",
+    "difficulty": "beginner",
+    "fco_briefing": "White attacks the center from the side. Track how many pieces control d5 before exchanging pawns.",
+    "move_sequence": [
+      "c4",
+      "e5",
+      "Nc3",
+      "Nf6",
+      "g3",
+      "d5"
+    ],
+    "moves_explained": [
+      {
+        "san": "c4",
+        "side": "white",
+        "explanation": "Control d5 from the flank."
+      },
+      {
+        "san": "e5",
+        "side": "black",
+        "explanation": "Take space and control d4."
+      },
+      {
+        "san": "Nc3",
+        "side": "white",
+        "explanation": "Bring a second attacker to d5."
+      },
+      {
+        "san": "Nf6",
+        "side": "black",
+        "explanation": "Support the advance of the d-pawn."
+      },
+      {
+        "san": "g3",
+        "side": "white",
+        "explanation": "Make room for the bishop on g2."
+      },
+      {
+        "san": "d5",
+        "side": "black",
+        "explanation": "Challenge the c4 pawn before White castles."
+      }
+    ],
+    "strategic_themes": [
+      "Central control",
+      "Development"
+    ],
+    "key_idea": "White attacks the center from the side. Track how many pieces control d5 before exchanging pawns.",
+    "common_mistake": "Ignoring the central break can leave the knight on c3 exposed to a pawn advance.",
+    "resulting_position": "White attacks the center from the side. Track how many pieces control d5 before exchanging pawns.",
+    "variations": [
+      {
+        "name": "Two more moves",
+        "moves": [
+          {
+            "san": "c4",
+            "side": "white",
+            "explanation": "Control d5 from the flank."
+          },
+          {
+            "san": "e5",
+            "side": "black",
+            "explanation": "Take space and control d4."
+          },
+          {
+            "san": "Nc3",
+            "side": "white",
+            "explanation": "Bring a second attacker to d5."
+          },
+          {
+            "san": "Nf6",
+            "side": "black",
+            "explanation": "Support the advance of the d-pawn."
+          },
+          {
+            "san": "g3",
+            "side": "white",
+            "explanation": "Make room for the bishop on g2."
+          },
+          {
+            "san": "d5",
+            "side": "black",
+            "explanation": "Challenge the c4 pawn before White castles."
+          },
+          {
+            "san": "cxd5",
+            "side": "white",
+            "explanation": "Remove the central pawn."
+          },
+          {
+            "san": "Nxd5",
+            "side": "black",
+            "explanation": "Recapture with a developed piece."
+          }
+        ],
+        "key_idea": "Remove the central pawn. Recapture with a developed piece."
+      }
+    ]
+  }
+]
